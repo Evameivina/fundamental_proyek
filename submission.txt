@@ -1,0 +1,14 @@
+Nama: Eva Meivina Dwiana
+Proyek: Belajar Fundamental Pemrosesan Data
+
+File yang diuji:
+- extract.py
+- transform.py
+- load.py
+
+Cara menjalankan:
+Menjalankan skrip utama:
+- python main.py
+
+Menjalankan pengujian:
+- pytest -v test/
